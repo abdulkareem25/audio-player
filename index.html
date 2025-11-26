@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Audio Player</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="wrap">
+    <div class="player">
+
+      <section class="stage">
+        <div class="playlist-title">Playlist</div>
+        <div class="playlist-sub">Daily Mix</div>
+
+        <div class="circle-wrap" aria-hidden="false">
+          <div class="ring" id="progressRing" style="--progress:68">
+              <div class="album" aria-hidden="true">
+                <!-- use your album artwork here -->
+                <img src="https://picsum.photos/seed/1/120" alt="Album art">
+              </div>
+
+              <!-- central play button (no JS here). toggle classes with JS later -->
+              <button class="play-btn" aria-label="Play / Pause" data-action="toggle">
+                <!-- simple pause icon (CSS only) -->
+                <svg class="icon pause" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                  <rect x="6" y="5" width="4" height="14" rx="1"></rect>
+                  <rect x="14" y="5" width="4" height="14" rx="1"></rect>
+                </svg>
+              </button>
+          </div>
+        </div>
+
+        <!-- navigation arrows -->
+        <div class="navs">
+          <div class="btn prev" data-action="prev" title="Previous">
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M15 18l-8-6 8-6v12z"></path></svg>
+          </div>
+
+          <div class="time">2:34</div>
+
+          <div class="btn next" data-action="next" title="Next">
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M9 6l8 6-8 6V6z"></path></svg>
+          </div>
+        </div>
+      </section>
+
+      <!-- Right column: playlist -->
+      <aside class="side" aria-label="Up next playlist">
+        <h4>Next up</h4>
+
+        <div class="track" data-index="0" data-playing="true" tabindex="0">
+          <div class="thumb"><img src="https://picsum.photos/seed/1/120" alt="thumb"></div>
+          <div class="meta"><div class="title">Your lovin'</div><div class="artist">Yours Artist · MXL</div></div>
+          <div class="dur">3:23</div>
+        </div>
+
+        <div class="track" data-index="1" tabindex="0">
+          <div class="thumb"><img src="https://picsum.photos/seed/2/120" alt="thumb"></div>
+          <div class="meta"><div class="title">Hold N Back</div><div class="artist">Baker</div></div>
+          <div class="dur">3:11</div>
+        </div>
+
+        <div class="track" data-index="2" tabindex="0">
+          <div class="thumb"><img src="https://picsum.photos/seed/3/120" alt="thumb"></div>
+          <div class="meta"><div class="title">Too Late</div><div class="artist">The Weekend</div></div>
+          <div class="dur">3:08</div>
+        </div>
+
+        <div class="track" data-index="3" tabindex="0">
+          <div class="thumb"><img src="https://picsum.photos/seed/4/120" alt="thumb"></div>
+          <div class="meta"><div class="title">Rain</div><div class="artist">Altech, AJ Theory</div></div>
+          <div class="dur">3:05</div>
+        </div>
+
+        <div class="track" data-index="4" tabindex="0">
+          <div class="thumb"><img src="https://picsum.photos/seed/5/120" alt="thumb"></div>
+          <div class="meta"><div class="title">21</div><div class="artist">M.I.E.</div></div>
+          <div class="dur">2:48</div>
+        </div>
+
+        <div class="track" data-index="5" tabindex="0">
+          <div class="thumb"><img src="https://picsum.photos/seed/6/120" alt="thumb"></div>
+          <div class="meta"><div class="title">Violent Crimes</div><div class="artist">Kanye West</div></div>
+          <div class="dur">3:39</div>
+        </div>
+
+      </aside>
+
+    </div>
+  </div>
+</body>
+</html>
