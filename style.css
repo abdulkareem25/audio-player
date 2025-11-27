@@ -125,10 +125,6 @@ body {
 
 /* Play Button */
 .play-btn {
-  position: absolute;
-  left: 50%;
-  top: 50%;
-  transform: translate(-50%, -50%);
   width: 86px;
   height: 86px;
   border-radius: 50%;
@@ -142,18 +138,30 @@ body {
 }
 
 .play-btn:hover {
-  transform: translate(-50%, -50%) scale(1.08);
+  transform: scale(1.08);
   box-shadow: 0 20px 56px rgba(255, 77, 143, 0.45);
 }
 
 .play-btn:active {
-  transform: translate(-50%, -50%) scale(0.96);
+  transform: scale(0.96);
 }
 
 .play-btn .icon {
   width: 30px;
   height: 30px;
   fill: white;
+}
+
+.pause-icon {
+  display: none;
+}
+
+.playing .pause-icon {
+  display: block;
+}
+
+.playing .play-icon {
+  display: none;
 }
 
 /* Navigation */
@@ -182,7 +190,7 @@ body {
 .navs .btn:hover {
   background: linear-gradient(135deg, rgba(255, 77, 143, 0.15), rgba(0, 217, 255, 0.08));
   border-color: rgba(255, 77, 143, 0.3);
-  transform: translateY(-3px);
+  transform: scale(1.08);
 }
 
 .navs .btn svg {
@@ -196,11 +204,8 @@ body {
   fill: var(--accent-light);
 }
 
-.time {
-  color: #b8c5dd;
-  font-size: 14px;
-  font-weight: 600;
-  letter-spacing: 0.3px;
+.navs .btn:active {
+  transform: scale(0.96);
 }
 
 /* Playlist Sidebar */

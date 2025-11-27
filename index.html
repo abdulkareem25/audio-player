@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -7,10 +8,11 @@
   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
   <div class="wrap">
     <div class="player">
-      
+
       <!-- Main Player Section -->
       <section class="stage">
         <div class="playlist-title">Playlist</div>
@@ -20,32 +22,34 @@
           <div class="ring" id="progressRing">
             <div class="inner-ring">
               <div class="album">
-                <img src="https://picsum.photos/seed/1/120" alt="Album art">
+                <img src="./assets/images/default.webp" alt="Album art">
               </div>
-              
-              <button class="play-btn" aria-label="Play/Pause">
-                <svg class="icon" viewBox="0 0 24 24">
-                  <rect x="6" y="5" width="4" height="14" rx="1"/>
-                  <rect x="14" y="5" width="4" height="14" rx="1"/>
-                </svg>
-              </button>
             </div>
           </div>
         </div>
 
         <!-- Controls -->
         <div class="navs">
-          <button class="btn" aria-label="Previous">
+          <button class="btn prev" aria-label="Previous">
             <svg viewBox="0 0 24 24">
-              <path d="M15 18l-8-6 8-6v12z"/>
+              <path d="M15 18l-8-6 8-6v12z" />
             </svg>
           </button>
 
-          <div class="time">2:34</div>
+          <button class="play-btn" aria-label="Play/Pause">
+            <svg class="icon pause-icon" viewBox="0 0 24 24">
+              <rect x="6" y="5" width="4" height="14" rx="1" />
+              <rect x="14" y="5" width="4" height="14" rx="1" />
+            </svg>
 
-          <button class="btn" aria-label="Next">
+            <svg class="icon play-icon" viewBox="0 0 24 24">
+              <polygon points="8,5 8,19 18,12" />
+            </svg>
+          </button>
+
+          <button class="btn next" aria-label="Next">
             <svg viewBox="0 0 24 24">
-              <path d="M9 6l8 6-8 6V6z"/>
+              <path d="M9 6l8 6-8 6V6z" />
             </svg>
           </button>
         </div>
@@ -54,75 +58,12 @@
       <!-- Playlist Sidebar -->
       <aside class="side">
         <h4>Next up</h4>
-
-        <div class="track active" tabindex="0">
-          <div class="thumb">
-            <img src="https://picsum.photos/seed/1/120" alt="Track thumbnail">
-          </div>
-          <div class="meta">
-            <div class="title">Your lovin'</div>
-            <div class="artist">Yours Artist · MXL</div>
-          </div>
-          <div class="dur">3:23</div>
-        </div>
-
-        <div class="track" tabindex="0">
-          <div class="thumb">
-            <img src="https://picsum.photos/seed/2/120" alt="Track thumbnail">
-          </div>
-          <div class="meta">
-            <div class="title">Hold N Back</div>
-            <div class="artist">Baker</div>
-          </div>
-          <div class="dur">3:11</div>
-        </div>
-
-        <div class="track" tabindex="0">
-          <div class="thumb">
-            <img src="https://picsum.photos/seed/3/120" alt="Track thumbnail">
-          </div>
-          <div class="meta">
-            <div class="title">Too Late</div>
-            <div class="artist">The Weekend</div>
-          </div>
-          <div class="dur">3:08</div>
-        </div>
-
-        <div class="track" tabindex="0">
-          <div class="thumb">
-            <img src="https://picsum.photos/seed/4/120" alt="Track thumbnail">
-          </div>
-          <div class="meta">
-            <div class="title">Rain</div>
-            <div class="artist">Altech, AJ Theory</div>
-          </div>
-          <div class="dur">3:05</div>
-        </div>
-
-        <div class="track" tabindex="0">
-          <div class="thumb">
-            <img src="https://picsum.photos/seed/5/120" alt="Track thumbnail">
-          </div>
-          <div class="meta">
-            <div class="title">21</div>
-            <div class="artist">M.I.E.</div>
-          </div>
-          <div class="dur">2:48</div>
-        </div>
-
-        <div class="track" tabindex="0">
-          <div class="thumb">
-            <img src="https://picsum.photos/seed/6/120" alt="Track thumbnail">
-          </div>
-          <div class="meta">
-            <div class="title">Violent Crimes</div>
-            <div class="artist">Kanye West</div>
-          </div>
-          <div class="dur">3:39</div>
-        </div>
       </aside>
 
     </div>
   </div>
+
+  <script src="script.js"></script>
 </body>
+
 </html>
